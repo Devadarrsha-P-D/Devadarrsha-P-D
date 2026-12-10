@@ -90,17 +90,7 @@ const devadarrsha = {
 </p>
 
 ---
-##  Currently Learning
-
-* 🧠 Deep Learning
-* 🤖 Neural Networks
-* ⛓️ Blockchain
-* 🗄️ Advanced SQL
-* ⚙️ Backend Development
-  
----
-
-## 📫 Connect With Me
+## Connect through
 
 📧 **Email:** [devadarrshaofficial@gmail.com](mailto:devadarrshaofficial@gmail.com)
 💼 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/devadarrsha-p-d-81b64b3a4/)
