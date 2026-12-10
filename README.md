@@ -6,8 +6,7 @@
 </div>
 
 ---
-
-🧑‍💻 About Me
+## About Me
 
 ```javascript
 const devadarrsha = {
@@ -101,7 +100,7 @@ const devadarrsha = {
   
 ---
 
-## 💼 Experience
+##  Experience
 
 > As a computer science student, my experience comes from hands-on project building, competitive events, and workshops.
 
